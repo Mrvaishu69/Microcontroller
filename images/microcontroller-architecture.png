@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Von Neumann vs Harvard Architecture Diagram -->
+  <defs>
+    <linearGradient id="vonNeumannGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E3F2FD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#BBDEFB;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="harvardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C8E6C9;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="busGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#90CAF9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64B5F6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#F5F5F5"/>
+
+  <!-- Title -->
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1565C0">Von Neumann vs Harvard Architecture</text>
+
+  <!-- Von Neumann Architecture -->
+  <g id="von-neumann" transform="translate(50, 50)">
+    <rect x="0" y="0" width="150" height="120" rx="8" ry="8" fill="url(#vonNeumannGrad)" stroke="#90CAF9" stroke-width="2"/>
+    <text x="75" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1565C0" font-weight="bold">Von Neumann</text>
+    
+    <!-- Shared Memory -->
+    <rect x="20" y="30" width="110" height="50" rx="4" ry="4" fill="#FFFFFF" stroke="#64B5F6" stroke-width="1.5"/>
+    <text x="75" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#424242">Memory</text>
+    <text x="75" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">Instructions + Data</text>
+    
+    <!-- CPU -->
+    <circle cx="75" cy="100" r="20" fill="#FFF3E0" stroke="#FFB74D" stroke-width="1.5"/>
+    <text x="75" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#EF6C00">CPU</text>
+    
+    <!-- Shared Bus -->
+    <line x1="75" y1="80" x2="75" y2="30" stroke="#FFB74D" stroke-width="2" marker-end="url(#arrowhead)"/>
+  </g>
+
+  <!-- Harvard Architecture -->
+  <g id="harvard" transform="translate(200, 50)">
+    <rect x="0" y="0" width="150" height="120" rx="8" ry="8" fill="url(#harvardGrad)" stroke="#81C784" stroke-width="2"/>
+    <text x="75" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#2E7D32" font-weight="bold">Harvard</text>
+    
+    <!-- Instruction Memory -->
+    <rect x="20" y="30" width="50" height="50" rx="4" ry="4" fill="#FFFFFF" stroke="#81C784" stroke-width="1.5"/>
+    <text x="45" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#424242">Inst Mem</text>
+    
+    <!-- Data Memory -->
+    <rect x="80" y="30" width="50" height="50" rx="4" ry="4" fill="#FFFFFF" stroke="#81C784" stroke-width="1.5"/>
+    <text x="105" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#424242">Data Mem</text>
+    
+    <!-- CPU -->
+    <circle cx="75" cy="100" r="20" fill="#E8F5E9" stroke="#66BB6A" stroke-width="1.5"/>
+    <text x="75" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2E7D32">CPU</text>
+    
+    <!-- Separate Buses -->
+    <line x1="45" y1="80" x2="45" y2="30" stroke="#66BB6A" stroke-width="2" marker-end="url(#arrowhead)"/>
+    <line x1="105" y1="80" x2="105" y2="30" stroke="#66BB6A" stroke-width="2" marker-end="url(#arrowhead)"/>
+  </g>
+
+  <!-- Arrowhead definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#90CAF9" />
+    </marker>
+  </defs>
+
+  <!-- Labels -->
+  <text x="50" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">Single bus for data & instructions</text>
+  <text x="200" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">Separate buses for data & instructions</text>
+</svg>

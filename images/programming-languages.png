@@ -1,0 +1,95 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Programming Languages Comparison -->
+  <defs>
+    <linearGradient id="asmGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFEBEE;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFCDD2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E3F2FD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#BBDEFB;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="pythonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF3E0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFE0B2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="arduinoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C8E6C9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#F5F5F5"/>
+
+  <!-- Title -->
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1565C0">Microcontroller Programming Languages</text>
+
+  <!-- Assembly -->
+  <g id="assembly" transform="translate(50, 60)">
+    <rect x="0" y="0" width="80" height="60" rx="6" ry="6" fill="url(#asmGrad)" stroke="#F44336" stroke-width="2"/>
+    <text x="40" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#D32F2F" font-weight="bold">Assembly</text>
+    <text x="40" y="40" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#424242">MOV R0, #10</text>
+    <text x="40" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">Lowest level</text>
+  </g>
+
+  <!-- C/C++ -->
+  <g id="c" transform="translate(150, 60)">
+    <rect x="0" y="0" width="80" height="60" rx="6" ry="6" fill="url(#cGrad)" stroke="#2196F3" stroke-width="2"/>
+    <text x="40" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1565C0" font-weight="bold">C/C++</text>
+    <text x="40" y="40" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#424242">GPIO_Init();</text>
+    <text x="40" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">Industry standard</text>
+  </g>
+
+  <!-- MicroPython -->
+  <g id="micropython" transform="translate(250, 60)">
+    <rect x="0" y="0" width="80" height="60" rx="6" ry="6" fill="url(#pythonGrad)" stroke="#FF9800" stroke-width="2"/>
+    <text x="40" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#EF6C00" font-weight="bold">MicroPython</text>
+    <text x="40" y="40" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#424242">led.value(1)</text>
+    <text x="40" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">Beginner friendly</text>
+  </g>
+
+  <!-- Arduino -->
+  <g id="arduino" transform="translate(350, 60)">
+    <rect x="0" y="0" width="80" height="60" rx="6" ry="6" fill="url(#arduinoGrad)" stroke="#4CAF50" stroke-width="2"/>
+    <text x="40" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#388E3C" font-weight="bold">Arduino</text>
+    <text x="40" y="40" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#424242">digitalWrite(13,HIGH);</text>
+    <text x="40" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">Beginner friendly</text>
+  </g>
+
+  <!-- Comparison Matrix -->
+  <g transform="translate(50, 150)">
+    <!-- Headers -->
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="10" fill="#1565C0" font-weight="bold">Feature</text>
+    <text x="70" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1565C0" font-weight="bold">Assembly</text>
+    <text x="140" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1565C0" font-weight="bold">C/C++</text>
+    <text x="210" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1565C0" font-weight="bold">MicroPython</text>
+    <text x="280" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1565C0" font-weight="bold">Arduino</text>
+    
+    <!-- Horizontal line -->
+    <line x1="0" y1="5" x2="320" y2="5" stroke="#CCCCCC" stroke-width="1"/>
+    
+    <!-- Rows -->
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="9" fill="#424242">Performance</text>
+    <text x="70" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★★★</text>
+    <text x="140" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★★☆</text>
+    <text x="210" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#4CAF50">★★☆☆☆</text>
+    <text x="280" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★☆☆</text>
+    
+    <text x="0" y="35" font-family="Arial, sans-serif" font-size="9" fill="#424242">Learning Curve</text>
+    <text x="70" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#F44336">★☆☆☆☆</text>
+    <text x="140" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#FF9800">★★☆☆☆</text>
+    <text x="210" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★★☆</text>
+    <text x="280" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★★★</text>
+    
+    <text x="0" y="50" font-family="Arial, sans-serif" font-size="9" fill="#424242">Hardware Control</text>
+    <text x="70" y="50" text-anchor="middle" font="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★★★</text>
+    <text x="140" y="50" text-anchor="middle" font="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★★★</text>
+    <text x="210" y="50" text-anchor="middle" font="Arial, sans-serif" font-size="9" fill="#FF9800">★★☆☆☆</text>
+    <text x="280" y="50" text-anchor="middle" font="Arial, sans-serif" font-size="9" fill="#FF9800">★★☆☆☆</text>
+    
+    <text x="0" y="65" font-family="Arial, sans-serif" font-size="9" fill="#424242">Development Speed</text>
+    <text x="70" y="65" text-anchor="middle" font="Arial, sans-serif" font-size="9" fill="#F44336">★☆☆☆☆</text>
+    <text x="140" y="65" text-anchor="middle" font="Arial, sans-serif" font-size="9" fill="#FF9800">★★☆☆☆</text>
+    <text x="210" y="65" text-anchor="middle" font="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★★☆</text>
+    <text x="280" y="65" text-anchor="middle" font="Arial, sans-serif" font-size="9" fill="#4CAF50">★★★★★</text>
+  </g>
+</svg>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microcontroller Learning Guide</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fa-solid fa-microchip"></i> Microcontroller Learning Guide</h1>
+            <p>From Basics to Advanced Concepts</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#basics">Basics</a></li>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#programming">Programming</a></li>
+                <li><a href="#interfacing">Interfacing</a></li>
+                <li><a href="#advanced">Advanced Topics</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="basics" class="section">
+            <div class="container">
+                <h2><i class="fa-solid fa-seedling"></i> Basics of Microcontrollers</h2>
+                <div class="content">
+                    <div class="text">
+                        <p>A microcontroller is a compact integrated circuit designed to govern a specific operation in an embedded system. It includes a processor, memory, and input/output (I/O) peripherals on a single chip.</p>
+                        <h3>Key Characteristics:</h3>
+                        <ul>
+                            <li>Small size and low cost</li>
+                            <li>Integrated memory (RAM, ROM, Flash)</li>
+                            <li>Built-in I/O ports</li>
+                            <li>Designed for specific control applications</li>
+                            <li>Often used in embedded systems</li>
+                        </ul>
+
+                        <h3>Common Applications:</h3>
+                        <ul>
+                            <li>Automotive systems</li>
+                            <li>Consumer electronics</li>
+                            <li>Industrial automation</li>
+                            <li>Medical devices</li>
+                            <li>Internet of Things (IoT) devices</li>
+                        </ul>
+                    </div>
+                    <div class="image">
+                        <img src="images/microcontroller-basics.png" alt="Basic microcontroller diagram">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="architecture" class="section">
+            <div class="container">
+                <h2><i class="fa-solid fa-layer-group"></i> Microcontroller Architecture</h2>
+                <div class="content">
+                    <div class="text">
+                        <h3>Von Neumann vs Harvard Architecture:</h3>
+                        <p>Microcontrollers typically use either Von Neumann or Harvard architecture:</p>
+                        <ul>
+                            <li><strong>Von Neumann:</strong> Single memory space for both instructions and data</li>
+                            <li><strong>Harvard:</strong> Separate memory spaces for instructions and data (faster execution)</li>
+                        </ul>
+
+                        <h3>Core Components:</h3>
+                        <div class="components-grid">
+                            <div class="component">
+                                <h4>CPU (Central Processing Unit)</h4>
+                                <p>Executes instructions and performs calculations</p>
+                            </div>
+                            <div class="component">
+                                <h4>Memory</h4>
+                                <p>Includes RAM (volatile), ROM/Flash (non-volatile), and EEPROM</p>
+                            </div>
+                            <div class="component">
+                                <h4>I/O Ports</h4>
+                                <p>Digital and analog input/output pins for interfacing with external devices</p>
+                            </div>
+                            <div class="component">
+                                <h4>Timers/Counters</h4>
+                                <p>Used for timing operations, PWM generation, and event counting</p>
+                            </div>
+                            <div class="component">
+                                <h4>ADC/DAC</h4>
+                                <p>Analog-to-Digital and Digital-to-Analog converters for sensor interfacing</p>
+                            </div>
+                            <div class="component">
+                                <h4>Communication Interfaces</h4>
+                                <p>UART, SPI, I2C, CAN, USB for connecting with other devices</p>
+                            </div>
+                            <div class="component">
+                                <h4>Interrupt Controller</h4>
+                                <p>Handles asynchronous events efficiently</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image">
+                        <img src="images/microcontroller-architecture.png" alt="Microcontroller architecture diagram">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="programming" class="section">
+            <div class="container">
+                <h2><i class="fa-solid fa-code"></i> Microcontroller Programming</h2>
+                <div class="content">
+                    <div class="text">
+                        <h3>Programming Languages:</h3>
+                        <ul>
+                            <li><strong>Assembly Language:</strong> Low-level, hardware-specific, fast execution</li>
+                            <li><strong>C/C++:</strong> Most common, good balance of control and portability</li>
+                            <li><strong>MicroPython:</strong> Python variant for microcontrollers, easier learning curve</li>
+                            <li><strong>Arduino IDE:</strong> Simplified C/C++ with extensive libraries</li>
+                            <li><strong>Graphical Programming:</strong> Block-based environments like Scratch for microcontrollers</li>
+                        </ul>
+
+                        <h3>Basic Program Structure:</h3>
+                        <pre><code>#include <stdint.h>
+
+// Configuration bits/settings
+void setup() {
+    // Initialize peripherals, set pin modes, configure clocks
+}
+
+void loop() {
+    // Main program logic - runs repeatedly
+    // Read sensors, process data, control outputs
+}
+
+int main() {
+    setup();
+    while(1) {
+        loop();
+    }
+    return 0;
+}</code></pre>
+
+                        <h3>Development Tools:</h3>
+                        <ul>
+                            <li>IDEs: MPLAB X, STM32CubeIDE, Arduino IDE, PlatformIO</li>
+                            <li>Compilers: GCC, Keil, IAR, XC8/XC16/XC32</li>
+                            <li>Debuggers: JTAG, SWD, UART bootloaders</li>
+                            <li>Simulation tools: Proteus, QEMU</li>
+                        </ul>
+                    </div>
+                    <div class="image">
+                        <img src="images/programming-languages.png" alt="Programming languages comparison">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="interfacing" class="section">
+            <div class="container">
+                <h2><i class="fa-solid fa-plug"></i> Interfacing with Microcontrollers</h2>
+                <div class="content">
+                    <div class="text">
+                        <h3>Digital Interfacing:</h3>
+                        <ul>
+                            <li>LEDs (with current limiting resistors)</li>
+                            <li>Push buttons and switches</li>
+                            <li>Relays and MOSFETs for high-power control</li>
+                            <li>Seven-segment displays</li>
+                            <li>LCD character displays (HD44780 compatible)</li>
+                        </ul>
+
+                        <h3>Analog Interfacing:</h3>
+                        <ul>
+                            <li>Potentiometers</li>
+                            <li>Temperature sensors (LM35, DS18B20, thermistors)</li>
+                            <li>Light sensors (LDR, photodiodes)</li>
+                            <li>Gas sensors, pressure sensors, humidity sensors</li>
+                            <li>Accelerometers and gyroscopes</li>
+                        </ul>
+
+                        <h3>Communication Protocols:</h3>
+                        <div class="protocols-grid">
+                            <div class="protocol">
+                                <h4>UART (Universal Asynchronous Receiver-Transmitter)</h4>
+                                <p>Simple serial communication, TX/RX lines, baud rate configurable</p>
+                            </div>
+                            <div class="protocol">
+                                <h4>SPI (Serial Peripheral Interface)</h4>
+                                <p>Synchronous, full-duplex, MOSI/MISO/SS/SCK lines, high speed</p>
+                            </div>
+                            <div class="protocol">
+                                <h4>I2C (Inter-Integrated Circuit)</h4>
+                                <p>Synchronous, half-duplex, SDA/SCL lines, multi-master capable, addressable</p>
+                            </div>
+                            <div class="protocol">
+                                <h4>CAN (Controller Area Network)</h4>
+                                <p>Robust automotive bus, differential signaling, error handling</p>
+                            </div>
+                        </div>
+
+                        <h3>Example: LED Blinking Circuit:</h3>
+                        <pre><code>// Arduino Uno example
+const int ledPin = 13; // Built-in LED
+
+void setup() {
+    pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+    digitalWrite(ledPin, HIGH);
+    delay(1000);
+    digitalWrite(ledPin, LOW);
+    delay(1000);
+}</code></pre>
+                    </div>
+                    <div class="image">
+                        <img src="images/interfacing-examples.png" alt="Interfacing examples diagram">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="advanced" class="section">
+            <div class="container">
+                <h2><i class="fa-solid fa-rocket"></i> Advanced Topics</h2>
+                <div class="content">
+                    <div class="text">
+                        <h3>Real-Time Operating Systems (RTOS):</h3>
+                        <p>For complex applications requiring task scheduling:</p>
+                        <ul>
+                            <li>FreeRTOS - Popular open-source RTOS</li>
+                            <li>Zephyr - Linux Foundation project for IoT</li>
+                            <li>ThreadX - Commercial RTOS</li>
+                            <li>Micrium µC/OS-II/III</li>
+                        </ul>
+
+                        <h3>Power Management Techniques:</h3>
+                        <ul>
+                            <li>Sleep modes (idle, standby, shutdown)</li>
+                            <li>Dynamic voltage and frequency scaling (DVFS)</li>
+                            <li>Peripheral clock gating</li>
+                            <li>Low-power sensor interfacing</li>
+                            <li>Energy harvesting considerations</li>
+                        </ul>
+
+                        <h3>Security Features:</h3>
+                        <ul>
+                            <li>Hardware encryption accelerators (AES, DES)</li>
+                            <li>True random number generators (TRNG)</li>
+                            <li>Secure boot and firmware integrity checking</li>
+                            <li>Memory protection units (MPU)</li>
+                            <li>Tamper detection and response</li>
+                        </ul>
+
+                        <h3>Advanced Peripherals:</h3>
+                        <div class="advanced-peripherals">
+                            <div class="peripheral">
+                                <h4>DMA (Direct Memory Access)</h4>
+                                <p>Transfers data without CPU intervention</p>
+                            </div>
+                            <div class="peripheral">
+                                <h4>USB On-The-Go (OTG)</h4>
+                                <p>Device can act as host or peripheral</p>
+                            </div>
+                            <div class="peripheral">
+                                <h4>Ethernet MAC</h4>
+                                <p>For network-connected applications</p>
+                            </div>
+                            <div class="peripheral">
+                                <h4>Graphics Controllers</h4>
+                                <p>For TFT/LCD display driving</p>
+                            </div>
+                            <div class="peripheral">
+                                <h4>Motor Control PWM</h4>
+                                <p>Advanced PWM for BLDC, stepper motors</p>
+                            </div>
+                            <div class="peripheral">
+                                <h4>Capacitive Touch Sensing</h4>
+                                <p>For touch buttons and sliders</p>
+                            </div>
+                        </div>
+
+                        <h3>IoT Connectivity:</h3>
+                        <ul>
+                            <li>Wi-Fi (ESP8266/ESP32, CYW4343W)</li>
+                            <li>Bluetooth/BLE (nRF52, CC2640, ESP32)</li>
+                            <li>LoRaWAN (for long-range, low-power)</li>
+                            <li>Cellular (NB-IoT, LTE-M, 2G/3G fallback)</li>
+                            <li>Thread/Zigbee (mesh networking)</li>
+                        </ul>
+                    </div>
+                    <div class="image">
+                        <img src="images/advanced-topics.png" alt="Advanced microcontroller concepts">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2><i class="fa-solid fa-tools"></i> Hands-On Projects</h2>
+                <div class="content">
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <h3><i class="fa-solid fa-thermometer-half"></i> Temperature Monitoring System</h3>
+                            <p>Read temperature from sensor and display on LCD</p>
+                            <ul>
+                                <li>Components: MCU, temperature sensor (LM35/DHT11), LCD, resistors</li>
+                                <li>Skills: Analog reading, LCD interfacing, basic control</li>
+                                <li>Extension: Add data logging to EEPROM/SD card</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-card">
+                            <h3><i class="fa-solid fa-bolt"></i> Motor Speed Control</h3>
+                            <p>PWM-based DC motor speed control with potentiometer</p>
+                            <ul>
+                                <li>Components: MCU, DC motor, motor driver (L298N), potentiometer</li>
+                                <li>Skills: PWM generation, analog input, motor control</li>
+                                <li>Extension: Add RPM measurement with encoder</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-card">
+                            <h3><i class="fa-solid fa-wifi"></i> IoT Weather Station</h3>
+                            <p>Collect and upload weather data to cloud platform</p>
+                            <ul>
+                                <li>Components: MCU with Wi-Fi, multiple sensors (temp, humidity, pressure)</li>
+                                <li>Skills: Sensor interfacing, Wi-Fi communication, API integration</li>
+                                <li>Extension: Add solar power and deep sleep modes</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-card">
+                            <h3><i class="fa-solid fa-robot"></i> Line Following Robot</h3>
+                            <p>Autonomous robot that follows a black line on white surface</p>
+                            <ul>
+                                <li>Components: MCU, IR sensors, motor driver, chassis, wheels</li>
+                                <li>Skills: Sensor array processing, PID control, motor control</li>
+                                <li>Extension: Add obstacle avoidance with ultrasonic sensor</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-card">
+                            <h3><i class="fa-solid fa-heart-pulse"></i> ECG Monitor</h3>
+                            <p>Basic heart rate monitoring system</p>
+                            <ul>
+                                <li>Components: MCU, ECG sensor/ADS1292, OLED display, battery</li>
+                                <li>Skills: Analog signal processing, filtering, display interfacing</li>
+                                <li>Extension: Add Bluetooth data transmission to smartphone</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-card">
+                            <h3><i class="fa-solid fa-lock"></i> Access Control System</h3>
+                            <p>RFID-based door lock with logging</li>
+                            <ul>
+                                <li>Components: MCU, RFID reader (MFRC522), servo/lock mechanism, LCD</li>
+                                <li>Skills: RFID communication, servo control, data logging</li>
+                                <li>Extension: Add network connectivity for remote access</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-tips">
+                        <h3>Project Development Tips:</h3>
+                        <ol>
+                            <li>Start with a clear specification and block diagram</li>
+                            <li>Choose the right microcontroller for your needs (pins, peripherals, power)</li>
+                            <li>Use development boards for prototyping (Arduino, STM32 Discovery, ESP32 DevKit)</li>
+                            <li>Implement and test one subsystem at a time</li>
+                            <li>Use version control for your code (Git)</li>
+                            <li>Document your schematics and code thoroughly</li>
+                            <li>Consider manufacturability and cost for final product</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Microcontroller Learning Guide. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

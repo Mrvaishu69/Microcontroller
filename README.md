@@ -110,11 +110,34 @@ This website is compatible with all modern browsers:
 
 ## Vercel Analytics
 
-This website includes Vercel Analytics for privacy-friendly website analytics. To activate it:
+This website includes Vercel Web Analytics for privacy-friendly, real-time traffic insights.
 
-1. Replace `YOUR_SITE_DOMAIN` in the script tag in both `index.html` and `404.html` with your actual Vercel domain (e.g., `your-site.vercel.app`)
-2. The analytics script is already added to the `<head>` section of both HTML files.
-3. Once deployed to Vercel, page views and other metrics will be available in your Vercel dashboard.
+### Implementation
+
+The latest Vercel Analytics implementation uses the CDN script tag:
+
+```html
+<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+```
+
+This script is already included in the `<head>` section of both `index.html` and `404.html`.
+
+### How It Works
+
+1. **Automatic Tracking**: Once deployed to Vercel, the analytics script automatically tracks page views and web vitals.
+2. **No Configuration Required**: The script automatically detects your domain and sends data to your Vercel dashboard.
+3. **Privacy-Friendly**: No cookies, respects Do Not Track, and GDPR compliant.
+4. **Real-Time Insights**: View traffic data, page views, and web vitals in real-time from your Vercel dashboard.
+
+### Viewing Analytics
+
+After deployment:
+1. Go to your Vercel dashboard
+2. Select your project
+3. Navigate to the "Analytics" tab
+4. View page views, unique visitors, top pages, and web vitals metrics
+
+No additional setup or configuration is required - analytics will automatically start tracking once deployed.
 
 ## License
 

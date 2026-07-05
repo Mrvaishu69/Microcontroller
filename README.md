@@ -108,6 +108,14 @@ This website is compatible with all modern browsers:
 - Icons from Font Awesome (https://fontawesome.com)
 - Design inspiration from various educational resources
 
+## Vercel Analytics
+
+This website includes Vercel Analytics for privacy-friendly website analytics. To activate it:
+
+1. Replace `YOUR_SITE_DOMAIN` in the script tag in both `index.html` and `404.html` with your actual Vercel domain (e.g., `your-site.vercel.app`)
+2. The analytics script is already added to the `<head>` section of both HTML files.
+3. Once deployed to Vercel, page views and other metrics will be available in your Vercel dashboard.
+
 ## License
 
 This project is open source and available for personal and educational use.
